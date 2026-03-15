@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "Exemplo Ponto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.62,
+          -20.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "Exemplo Linha"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -54.63,
+            -20.47
+          ],
+          [
+            -54.62,
+            -20.46
+          ],
+          [
+            -54.61,
+            -20.45
+          ]
+        ]
+      }
+    }
+  ]
+}

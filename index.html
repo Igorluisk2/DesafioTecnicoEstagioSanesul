@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebGeoApp Sanesul</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-draw/dist/leaflet.draw.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-block">
+        <p class="eyebrow">Desafio técnico</p>
+        <h1>GeoApp Sanesul</h1>
+        <p class="subtitle">
+          Visualização, importação e CRUD de elementos geográficos em mapa interativo.
+        </p>
+      </div>
+
+      <section class="card controls-card">
+        <h2>Controles</h2>
+        <label for="fileInput" class="file-label">Importar JSON / GeoJSON</label>
+        <input type="file" id="fileInput" accept=".json,.geojson,application/json" />
+
+        <div class="button-row">
+          <button id="exportBtn" class="primary-btn">Exportar GeoJSON</button>
+          <button id="fitBtn" class="ghost-btn">Centralizar camadas</button>
+        </div>
+
+        <div class="legend">
+          <span><i class="legend-dot legend-blue"></i> Camadas importadas</span>
+          <span><i class="legend-dot legend-green"></i> Elementos criados</span>
+          <span><i class="legend-dot legend-orange"></i> Unidades Sanesul</span>
+        </div>
+
+        <p id="statusMessage" class="status-message">
+          Pronto para importar um arquivo GeoJSON ou desenhar no mapa.
+        </p>
+      </section>
+
+      <section class="card info-card">
+        <h2>Detalhes do elemento</h2>
+        <div id="featureInfo" class="feature-info empty-state">
+          Clique em qualquer elemento do mapa para visualizar propriedades e coordenadas.
+        </div>
+      </section>
+
+      <section class="card tips-card">
+        <h2>Instruções</h2>
+        <ul>
+          <li>Use a barra de desenho do mapa para criar, editar e excluir geometrias.</li>
+          <li>Importe o arquivo <strong>dados/exemplo.geojson</strong> para testar rapidamente.</li>
+          <li>Os elementos criados pelo usuário podem ser exportados em GeoJSON.</li>
+        </ul>
+      </section>
+    </aside>
+
+    <main class="map-panel">
+      <div id="map"></div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-draw/dist/leaflet.draw.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
